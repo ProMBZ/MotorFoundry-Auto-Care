@@ -1,0 +1,6 @@
+{
+  "name": "MotorFoundry Auto Care",
+  "description": "Good Repairs. Clear Answers. Better Drives. Modern American automotive repair, engine diagnostics, brakes, tires, and preventative maintenance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
